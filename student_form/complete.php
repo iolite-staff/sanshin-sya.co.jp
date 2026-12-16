@@ -69,7 +69,7 @@ $doorsColor
 　電話番号: {$_POST['bill-tel1']}-{$_POST['bill-tel2']}-{$_POST['bill-tel3']}
 
 
-	EOF;
+EOF;
 
 
 	//メール内容（管理者用）
@@ -77,12 +77,12 @@ $doorsColor
 下記の学生申し込みが入っております。
 
 {$content}
-	EOF;
+EOF;
 
 	//メール内容（お問い合わせ送信者用）
 	$sender_content = <<< EOF
 
-	EOF;
+EOF;
 
 	// Check if $_POST['family-name'] is empty
 	$sender_content .= <<< EOF
@@ -105,7 +105,7 @@ TEL/03-5617-3550　FAX/03-5617-3553
 info@sanshinsya.co.jp
 https://www.sanshin-sya.co.jp/
 ────────────────────────────────────
-	EOF;
+EOF;
 
 	// Check if $_POST['family-name'] is empty
 	if (!empty($_POST['family-name'])) {
